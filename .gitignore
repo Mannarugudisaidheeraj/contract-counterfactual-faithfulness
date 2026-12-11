@@ -2,7 +2,11 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+# project-specific
+work/
+cuad_raw/
+*.parquet
+*.zip
 # C extensions
 *.so
 
