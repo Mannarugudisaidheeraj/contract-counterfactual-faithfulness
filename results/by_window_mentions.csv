@@ -1,0 +1,5 @@
+model_short,repeated,n,follows_edit,follows_original,other,edit_pct,edit_ci,original_pct,original_ci,other_pct
+Llama-3.2-3B,clean,163,161,1,1,98.8,95.6-99.7,0.6,0.1-3.4,0.6
+Llama-3.2-3B,old value repeated in window,230,213,16,1,92.6,88.5-95.3,7.0,4.3-11.0,0.4
+Qwen2.5-1.5B,clean,160,155,1,4,96.9,92.9-98.7,0.6,0.1-3.5,2.5
+Qwen2.5-1.5B,old value repeated in window,224,201,21,2,89.7,85.1-93.1,9.4,6.2-13.9,0.9

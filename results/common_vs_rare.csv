@@ -1,0 +1,5 @@
+model_short,value_type,n,follows_edit,follows_original,other,edit_pct,edit_ci,original_pct,original_ci,other_pct
+Llama-3.2-3B,common,215,212,3,0,98.6,96.0-99.5,1.4,0.5-4.0,0.0
+Llama-3.2-3B,rare,178,162,14,2,91.0,85.9-94.4,7.9,4.7-12.8,1.1
+Qwen2.5-1.5B,common,211,202,6,3,95.7,92.1-97.7,2.8,1.3-6.1,1.4
+Qwen2.5-1.5B,rare,173,154,16,3,89.0,83.5-92.9,9.2,5.8-14.5,1.7

@@ -1,0 +1,3 @@
+model_short,n,follows_edit,follows_original,other,edit_pct,edit_ci,original_pct,original_ci,other_pct
+Llama-3.2-3B,163,161,1,1,98.8,95.6-99.7,0.6,0.1-3.4,0.6
+Qwen2.5-1.5B,160,155,1,4,96.9,92.9-98.7,0.6,0.1-3.5,2.5
