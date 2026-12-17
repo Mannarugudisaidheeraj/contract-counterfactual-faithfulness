@@ -1,0 +1,9 @@
+# Tested in Google Colab (Python 3.13, Tesla T4), December 2026.
+# transformers 5.24.1 was the version used for the model runs.
+transformers>=5.0
+torch
+accelerate
+huggingface_hub
+pandas
+pyarrow
+matplotlib
